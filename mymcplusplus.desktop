@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=MyMC++
+Comment=PlayStation 2 memory card manager
+Exec=mymcplus
+Icon=python
+Type=Application
+Categories=Game
+
