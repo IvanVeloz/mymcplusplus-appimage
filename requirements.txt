@@ -1,1 +1,4 @@
+# wxPython==4.2.1  # disabled to use apt distribution
+# PyOpenGL==3.1.7  # disabled to use apt distribution
+numpy
 mymcplusplus[gui]==3.1.0

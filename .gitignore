@@ -1,2 +1,4 @@
 *.AppImage
 .venv
+AppDir/
+appimage-build/
