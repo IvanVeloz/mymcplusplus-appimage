@@ -49,22 +49,6 @@ AppDir:
       # See https://docs.python.org/3/using/cmdline.html#envvar-PYTHONPATH
       PYTHONPATH: '${APPDIR}/usr/lib/python3.12/site-packages'
 
-#  after_bundle: |
-#    echo "AppDir is ${TARGET_APPDIR}. Should not be blank."
-#    # Set python 3.12 env
-#    export PYTHONHOME=${TARGET_APPDIR}/usr
-#    export PYTHONPATH=${TARGET_APPDIR}/usr/lib/python3.12/site-packages:${TARGET_APPDIR}/usr/lib/python3.12
-#    export PATH=${TARGET_APPDIR}/usr/bin:$PATH
-#    # Set python 3.12 as default
-#    ln -fs python3.12 ${TARGET_APPDIR}/usr/bin/python3
-#    # Install pip
-#    curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
-#    python3.12 get-pip.py --break-system-packages
-#    # Install pipenv
-#    python3.12 -m pip install pipenv --break-system-packages
-#    python3.12 -m pip install --break-system-packages --upgrade --isolated --no-input --ignore-installed --prefix=$TARGET_APPDIR/usr wheel
-#    python3.12 -m pip install --break-system-packages --upgrade --isolated --no-input --ignore-installed --prefix=$TARGET_APPDIR/usr -r ./requirements.txt
-
   test:
     fedora:
       image: appimagecrafters/tests-env:fedora-30
